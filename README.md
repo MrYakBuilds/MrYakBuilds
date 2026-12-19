@@ -8,6 +8,10 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [主控会主动查证吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/inquiry.html)
+
+上一次，两张工单的投票结果完全相同，主控无法区分。我让主控按需查原始期限，让系统从每次查证带来的得失中学习。48 张模拟测试单中，我刻意加入了条款漏判。模型自己改写的建议在验证集上有进步，在测试集上却从 36 张分对降到 32 张。我把“何时查”和“怎样核算”拆开。在另一批 96 张模拟工单上，同一套查询策略配合 14B 分对 87 张，配合程序核算分对 96 张。[查看逐单回放与实验设计](https://github.com/MrYakBuilds/return-ops/blob/main/study/INQUIRY.md)
+
 ## [主控为什么会分错单？](https://mryakbuilds.github.io/fieldnotes-ai/returns/lead.html)
 
 N03 和 N07 收到的三票完全相同，都只要求补凭证。但 N07 还有两条冲突的退货期限，条款角色漏报了。我在 Colab 上固定三个角色的输出，比较 Qwen3-4B、14B 和固定优先级。两个模型各自复盘、改写三次，其中一版把两条应当拦截的消息送进了正常审批队列，系统自动回滚。 [逐轮输出和复现方法](https://github.com/MrYakBuilds/return-ops/blob/main/study/LEAD.md)

@@ -8,6 +8,10 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [Agent 元认知 · 这次匹配，值得再查吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/meta.html)
+
+我拿 Amazon ESCI 的真实搜索记录做了两轮实验。第一轮，小模型把 640 件商品全判成精确匹配，读完详情仍然没有改判。第二轮换用 4B 模型，另取 640 条记录，比较直接回答、查详情、请商品专家复核和暂缓处理。你可以改变一次误判的代价，看看主控在哪些商品上改变决定。[查看数据与方法](https://github.com/MrYakBuilds/return-ops/blob/main/study/META.md)
+
 ## [选择性遗忘 · 两条记忆都说三点，还要查吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/conflict.html)
 
 如果要还原当时的跨境订单截止时间，最新规则可能给出错误答案。我对照 10 个 IANA 历史版本，在 18 个时区核验 197,280 个正午换算结果。用两份常用日历的预算，比较保留最近版本和保护历史例外，再让 Qwen3-4B 决定何时回查。[查看实验与代码](https://github.com/MrYakBuilds/return-ops/blob/main/study/CONFLICT.md)

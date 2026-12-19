@@ -8,6 +8,12 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [多 Agent 实跑与失败复盘](https://mryakbuilds.github.io/fieldnotes-ai/returns/team.html)
+
+一张售后工单少了照片，财务、条款和凭证三个角色却一致建议通过。我用 Colab T4 跑了 Qwen3-4B，保留了角色交接、拦截记录、重试和五次改版的结果。
+
+在第二组 16 张新工单上，三个专业角色分别答对 16、15、16 张，主控只分对 5 张。我事后让相同的角色判断按固定优先级分流，结果是 15/16。这个小样本让我更关注角色之间如何传递决定。 [查看代码与原始输出](https://github.com/MrYakBuilds/return-ops/tree/main/study)
+
 ## Return Ops　电商售后项目
 
 一张实付 120 元的订单收到了 76 元和 68 元两笔申请。分别看都成立，同时批准就会超出 24 元。我把这个问题拆成三个可以单独运行、也可以串在一起的项目，2026 年 12 月实现。

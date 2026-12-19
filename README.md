@@ -8,6 +8,10 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [选择性遗忘 · 两条记忆都说三点，还要查吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/conflict.html)
+
+如果要还原当时的跨境订单截止时间，最新规则可能给出错误答案。我对照 10 个 IANA 历史版本，在 18 个时区核验 197,280 个正午换算结果。用两份常用日历的预算，比较保留最近版本和保护历史例外，再让 Qwen3-4B 决定何时回查。[查看实验与代码](https://github.com/MrYakBuilds/return-ops/blob/main/study/CONFLICT.md)
+
 ## [长期记忆实验 · 规则变了，旧账怎么算？](https://mryakbuilds.github.io/fieldnotes-ai/returns/memory.html)
 
 我用纽约市 TLC 的真实行程记录回放两次收费变化。主控看到连续两天的预测偏差后请求复核，新策略要经过第三天的数据验证。以 2025 年拥堵区费用为例，用新版重算旧账，准确率只有 32.28%。按行程日期和当时可用的版本查询，旧账准确率为 99.80%，最后 28 天为 85.49%。[数据与复现实验](https://github.com/MrYakBuilds/return-ops/blob/main/study/MEMORY.md)

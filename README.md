@@ -8,6 +8,18 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## Return Ops　电商售后项目
+
+一张实付 120 元的订单收到了 76 元和 68 元两笔申请。分别看都成立，同时批准就会超出 24 元。我把这个问题拆成三个可以单独运行、也可以串在一起的项目，2026 年 12 月实现。
+
+| 项目 | 业务问题 | 交付内容 |
+| --- | --- | --- |
+| [订单对账](https://mryakbuilds.github.io/fieldnotes-ai/returns/#ledger) | 同一订单被重复导入，如何防止重复统计？ | CSV 批处理、SQLite 事务、余额和超额清单 |
+| [LangChain 条款检索](https://mryakbuilds.github.io/fieldnotes-ai/returns/#policy) | 新旧退货政策同时存在，如何选择适用版本？ | 市场与日期过滤、双语关键词排序、冲突保留 |
+| [LangGraph 售后复核](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) | 多人同时操作，如何避免重复审批？ | 三个专业角色、人工审批、版本检查和事件记录 |
+
+[本地部署与测试](https://github.com/MrYakBuilds/return-ops)　公开页面回放合成工单。模型参与复核为可选功能，实际预留需要人工审批，系统不执行支付。
+
 ## 2022–2024　硕士阶段
 
 我在 Kaggle 学习和找数据，主要使用天池的中医药数据集。最初从数据采集、清洗和 scikit-learn 分类入手，后来用视觉模型识别、解析中药材图像，也做了 MRI 图像分类。我从 CNN 学到 Transformer，开始尝试将大模型生成的文字与图像标注对齐。

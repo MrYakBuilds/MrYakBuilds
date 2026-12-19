@@ -1,26 +1,32 @@
-<img align="right" width="100" src="https://raw.githubusercontent.com/MrYakBuilds/fieldnotes-ai/main/public/mr-yak.webp" alt="Mr Yak">
+<img align="right" width="96" src="https://raw.githubusercontent.com/MrYakBuilds/fieldnotes-ai/main/public/mr-yak.webp" alt="Mr Yak">
 
 # Mr Yak · she/her
 
-I build tiny AI experiments you can replay. My favorite part is where the model gets it wrong.
+我做过中药材图像识别、MRI 分类，后来做了电商。现在我研究 AI 如何核对证据。一张图配错一行标注，或一款商品引用了另一款的规格，模型都可能给出看似合理的答案。
 
-My prompt editor got **21/24** right. Shuffling the rules got **22/24**. [Try case 2 in Prompt Lab](https://mryakbuilds.github.io/fieldnotes-ai/rsi/). How would you teach a model to tell “19 on time” from “19 late”?
+I build small AI experiments you can replay. Try [shifting the annotations by one row](https://mryakbuilds.github.io/fieldnotes-ai/learn/#pair). On 360 digits, the same two classifiers go from **331** correct to **237**.
 
-[Portfolio](https://mryakbuilds.github.io/fieldnotes-ai/) · [七节双语教程 / Interactive course](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [Reproduction guide](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
+[个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
-## What I’ve been learning
+## 2022–2024　硕士阶段
 
-| Period | Trail | Question I revisited |
+我在 Kaggle 学习和找数据，主要使用天池的中医药数据集。最初从数据采集、清洗和 scikit-learn 分类入手，后来用视觉模型识别、解析中药材图像，也做了 MRI 图像分类。我从 CNN 学到 Transformer，开始尝试将大模型生成的文字与图像标注对齐。
+
+- [资料清洗](https://mryakbuilds.github.io/fieldnotes-ai/learn/#catalog)　编号写法不同，怎样辨认重复记录和冲突标签？
+- [MRI 划分](https://mryakbuilds.github.io/fieldnotes-ai/learn/#mri)　为什么随机标签也可能得到满分？另见 [2024 年腰椎 CNN 学习用 Fork](https://github.com/MrYakBuilds/LumbarSpine_CNN)。
+- [图文对齐](https://mryakbuilds.github.io/fieldnotes-ai/learn/#pair)　把描述和图像错开一行，再比较融合前后的结果。
+
+## 2025 年 6 月至今　从电商到 Agent
+
+硕士阶段之后，我做了电商。2025 年开始研究大模型和 LangChain。我把商品资料里的一个问题带进了现在的项目。一份规格表即使写得完全正确，它适用的款式、市场和日期也可能与用户的问题不同。
+
+| 阶段 | 学习与实践 | 可以查看的内容 |
 | --- | --- | --- |
-| 2018 | [Java and Android](https://github.com/MrYakBuilds/coolwether) | Where should a mobile app handle unreliable inputs? |
-| 2023 | [Imaging archive](https://github.com/MrYakBuilds/Quantum-Ecosystem-for-Efficient-Medical-Imaging) · repository created with earlier code | How do you check a split before trusting its score? |
-| 2024 | [Lumbar spine CNN](https://github.com/MrYakBuilds/LumbarSpine_CNN) · study fork | Could an image model recognize the subject instead of the class? |
-| 2024–25 | [LangChain study retrospective](https://mryakbuilds.github.io/fieldnotes-ai/learn/#chain) | How do you keep the evidence attached to a decision? |
-| 2026 | [Review workflow](https://github.com/MrYakBuilds/fieldnotes-ai/blob/main/labs/review.py) · [Prompt Lab](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/rsi) | Which changes survive a held-out comparison? |
+| 2025 | 大模型、LangChain 和电商场景 | [商品信息核验](https://mryakbuilds.github.io/fieldnotes-ai/learn/#listing)　切换新旧规格，查看证据如何变化 |
+| 2026.05 | 生成式搜索 | [学习用 Fork](https://github.com/MrYakBuilds/awesome-generative-engine-optimization) |
+| 2026.11 | 自主调研 Agent | [学习用 Fork](https://github.com/MrYakBuilds/Awesome-Autonomous-Research-Agent) |
+| 2026.12 | 检索、人工复核与提示词评测 | [Scout](https://mryakbuilds.github.io/fieldnotes-ai/scout/) / [LangGraph](https://mryakbuilds.github.io/fieldnotes-ai/learn/#graph) / [Prompt Lab](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) |
 
-The seven lessons and Split Review were built in December 2026. The MRI lesson uses synthetic identities. The LangChain dates describe my studies from memory.
+十节实验于 2026 年 12 月整理实现。中药材目录和商品资料使用模拟数据，MRI 划分用合成身份演示，图文对齐用公开手写数字和规则生成的描述。早期学习时间与代码发布日期分别记录。
 
-## Two quick experiments
-
-- [Shift a digit by one pixel](https://mryakbuilds.github.io/fieldnotes-ai/learn/#cnn). The CNN loses 142 correct answers across 360 images.
-- [Change the review budget](https://mryakbuilds.github.io/fieldnotes-ai/inspection/). How many more defects do you catch by inspecting 39 extra images?
+[Earlier Java work](https://github.com/MrYakBuilds/coolwether) · [Imaging archive and Split Review](https://github.com/MrYakBuilds/Quantum-Ecosystem-for-Efficient-Medical-Imaging) · [Industrial inspection](https://mryakbuilds.github.io/fieldnotes-ai/inspection/)

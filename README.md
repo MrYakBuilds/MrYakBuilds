@@ -8,6 +8,10 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [长期记忆实验 · 规则变了，旧账怎么算？](https://mryakbuilds.github.io/fieldnotes-ai/returns/memory.html)
+
+我用纽约市 TLC 的真实行程记录回放两次收费变化。主控看到连续两天的预测偏差后请求复核，新策略要经过第三天的数据验证。以 2025 年拥堵区费用为例，用新版重算旧账，准确率只有 32.28%。按行程日期和当时可用的版本查询，旧账准确率为 99.80%，最后 28 天为 85.49%。[数据与复现实验](https://github.com/MrYakBuilds/return-ops/blob/main/study/MEMORY.md)
+
 ## [主控会主动查证吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/inquiry.html)
 
 上一次，两张工单的投票结果完全相同，主控无法区分。我让主控按需查原始期限，让系统从每次查证带来的得失中学习。48 张模拟测试单中，我刻意加入了条款漏判。模型自己改写的建议在验证集上有进步，在测试集上却从 36 张分对降到 32 张。我把“何时查”和“怎样核算”拆开。在另一批 96 张模拟工单上，同一套查询策略配合 14B 分对 87 张，配合程序核算分对 96 张。[查看逐单回放与实验设计](https://github.com/MrYakBuilds/return-ops/blob/main/study/INQUIRY.md)

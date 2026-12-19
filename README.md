@@ -8,6 +8,10 @@ I build small AI experiments you can replay. Try [shifting the annotations by on
 
 [个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [代码与复现步骤](https://github.com/MrYakBuilds/fieldnotes-ai/tree/main/labs)
 
+## [主控为什么会分错单？](https://mryakbuilds.github.io/fieldnotes-ai/returns/lead.html)
+
+N03 和 N07 收到的三票完全相同，都只要求补凭证。但 N07 还有两条冲突的退货期限，条款角色漏报了。我在 Colab 上固定三个角色的输出，比较 Qwen3-4B、14B 和固定优先级。两个模型各自复盘、改写三次，其中一版把两条应当拦截的消息送进了正常审批队列，系统自动回滚。 [逐轮输出和复现方法](https://github.com/MrYakBuilds/return-ops/blob/main/study/LEAD.md)
+
 ## [多 Agent 实跑与失败复盘](https://mryakbuilds.github.io/fieldnotes-ai/returns/team.html)
 
 一张售后工单少了照片，财务、条款和凭证三个角色却一致建议通过。我用 Colab T4 跑了 Qwen3-4B，保留了角色交接、拦截记录、重试和五次改版的结果。

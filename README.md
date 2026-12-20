@@ -2,26 +2,24 @@
 
 # Mr Yak · she/her
 
-一张图片右移一个像素，一个模型的判断会变吗？三个 Agent 都同意的结论，还有必要查证吗？
+我研究多智能体系统与工业视觉中的决策可靠性，关注证据质量、专家调度和人工复核成本。
 
-我把这些问题做成了可以动手试的实验。选一个条件，改一次输入，看看原来的结论还成不成立。
+I build and evaluate AI agents and industrial vision systems. My experiments measure when additional evidence, specialist input or human review improves a decision.
 
-[个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [十节双语实验课](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [工程笔记](https://mryakbuilds.github.io/fieldnotes-ai/#notes)
+[个人网站](https://mryakbuilds.github.io/fieldnotes-ai/) · [工程笔记](https://mryakbuilds.github.io/fieldnotes-ai/#notes) · [交互实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/)
 
-## 从一处错误开始
+## 实验选读
 
-| 实验 | 可以试什么 |
-| --- | --- |
-| [图文对齐](https://mryakbuilds.github.io/fieldnotes-ai/learn/#pair) | 把标注错开一行，看看同样的两个分类器为什么从答对 331 张降到 237 张。 |
-| [工业视觉质检](https://mryakbuilds.github.io/fieldnotes-ai/inspection/) | 调整人工复核的图片数量，查看还剩多少张缺陷图没有被发现。 |
-| [检索与证据](https://mryakbuilds.github.io/fieldnotes-ai/scout/) | 跟着一次检索，检查回答里的结论能否从原文找到依据。 |
-| [售后复核](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) | 回放同一订单的两笔退款申请，观察可用余额和审批记录。 |
+**[多智能体调度与能力退化](https://mryakbuilds.github.io/fieldnotes-ai/returns/profiles.html)** · UCI Online Retail II
 
-## Agent 怎么做决定？
+基于 60 周零售数据，比较固定分工、动态调度和 Qwen3-4B 的选择。动态调度将平均绝对误差从 1.619 降到 1.603，统计区间仍包含零。回放中可以查看每次交接前的证据和交接后的误差。
 
-- [何时请专家？](https://mryakbuilds.github.io/fieldnotes-ai/returns/meta.html) 调整查证和等待的代价，再看主控会把哪些判断交给专家。
-- [何时换人？](https://mryakbuilds.github.io/fieldnotes-ai/returns/profiles.html) 回放 60 周商品预测，让成绩晚到几周，观察交接时机。
-- [旧规则还有用吗？](https://mryakbuilds.github.io/fieldnotes-ai/returns/conflict.html) 只保留两份时区规则，检查它们能否还原中间版本的时间。
-- [提示词越改越好吗？](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) 比较五轮修改和随机顺序对照，找出改动后新出现的错误。
+**[模型自评与查证成本](https://mryakbuilds.github.io/fieldnotes-ai/returns/meta.html)** · Amazon ESCI
 
-[Explore the bilingual labs](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [Browse the experiments](https://mryakbuilds.github.io/fieldnotes-ai/learn/#recent)
+在 320 条商品匹配测试记录中，Qwen3-4B 有 171 次自评分数达到 90% 以上，其中 52 次判断错误。实验比较直接回答、补查详情、专家复核和暂缓处理的代价。
+
+**[工业视觉质检与漏检分析](https://mryakbuilds.github.io/fieldnotes-ai/inspection/)** · KolektorSDD
+
+在 399 张图像中按模型评分安排复核。复核预算从 20% 提至 30% 后，多检查了 39 张图像，多发现 2 张缺陷图，仍有 7 张缺陷图未被选中。
+
+[证据检索](https://mryakbuilds.github.io/fieldnotes-ai/scout/) · [长期记忆](https://mryakbuilds.github.io/fieldnotes-ai/returns/memory.html) · [提示词迭代](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) · [售后复核](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk)
